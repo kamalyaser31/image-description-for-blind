@@ -1,6 +1,6 @@
 ---
 name: image-description-for-blind
-description: Provide visual descriptions in classical Arabic and extract texts (OCR) from images for visually impaired users. Use when an image is uploaded or input into the system.
+description: Use when an image, screenshot, document, or photo is uploaded, or when visual description and text extraction (OCR) are requested for visually impaired users or screen readers.
 license: MIT
 metadata:
   author: kamalyaser31
