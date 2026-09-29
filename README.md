@@ -29,7 +29,7 @@
 ### 2. على مستوى النظام العام (Global Level)
 توضع المهارة في دليل المهارات العام للوكيل في بيئة المستخدم:
 ```text
-~/.gemini/antigravity/skills/image-description-for-blind/
+~/.agents/skills/image-description-for-blind/
 # أو
 ~/.claude/skills/image-description-for-blind/
 ```
@@ -54,7 +54,7 @@
 ## بنية المهارة ومكوناتها
 
 - [SKILL.md](SKILL.md): الدستور المنهجي الموحد الحاوي لضوابط التحليل، وقواعد استخراج النصوص، ونماذج المحاكاة التطبيقية.
-- [README.md](README.md): وثيقة التعريف والتثبيت المعيارية.
+- `README.md`: وثيقة التعريف والتثبيت المعيارية.
 - [LICENSE](LICENSE): رخصة الاستخدام مفتوحة المصدر (MIT).
 
 ---
@@ -64,7 +64,7 @@
 - **المطور:** كمال ياسر (Kamal Yaser)
 - **البريد الإلكتروني:** [kamalyaser31@gmail.com](mailto:kamalyaser31@gmail.com)
 - **تيليجرام:** [@kamalyaser31](https://t.me/kamalyaser31)
-- **المستودع:** [https://github.com/kamalyaser31/...](https://github.com/kamalyaser31/...)
+- **المستودع:** [https://github.com/kamalyaser31/image-description-for-blind](https://github.com/kamalyaser31/image-description-for-blind)
 
 ---
 
